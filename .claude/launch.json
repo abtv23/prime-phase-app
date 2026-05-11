@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "prime-phase-2",
+      "runtimeExecutable": "/Users/ana-mariyaboteva/Desktop/prime-phase-2/prime-phase-2/node_modules/.bin/vite",
+      "runtimeArgs": ["--port", "5173"],
+      "port": 5173
+    }
+  ]
+}
